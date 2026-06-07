@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoPrime Motors</title>
+</head>
+<body>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">AutoPrime Motors</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Carros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#depoimentos">Depoimentos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="equipe.html">Equipe</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Carrossel -->
+    <header>
+        <div id="carouselPrincipal" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./Imagens/f40.jpg" class="d-block w-100 banner">
+                </div>
+                <div class="carousel-item">
+                    <img src="./Imagens/aventador.jpg" class="d-block w-100 banner">
+                </div>
+                <div class="carousel-item">
+                    <img src="./Imagens/jesko.jpg" class="d-block w-100 banner">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselPrincipal"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselPrincipal"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+        <div class="text-center py-5 bg-primary text-white">
+            <h1>Bem-vindo à AutoPrime Motors</h1>
+            <p>Os melhores carros para você.</p>
+        </div>
+    </header>
+    <!-- Sobre -->
+    <section id="sobre" class="container py-5">
+        <h2 class="text-center mb-4">Sobre Nós</h2>
+        <p class="lead text-center">
+            Somos uma empresa especializada na venda de veículos novos e seminovos,
+            oferecendo qualidade, segurança e confiança.
+        </p>
+    </section>
+    <!-- Produtos -->
+    <section id="produtos" class="container py-5">
+        <h2 class="text-center mb-5">Carros em Destaque</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow">
+                    <img src="./Imagens/BMW.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>BMW Série 3</h5>
+                        <p>Sofisticação e desempenho.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card shadow">
+                    <img src="./Imagens/audia4.avif" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Audi A4</h5>
+                        <p>Tecnologia e conforto.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card shadow">
+                    <img src="./Imagens/c180.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Mercedes C180</h5>
+                        <p>Elegância em cada detalhe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Acordeon 1 -->
+    <section class="container py-5">
+        <h2 class="text-center mb-4">Perguntas Frequentes</h2>
+        <div class="accordion" id="faq">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse"
+                        data-bs-target="#item1">
+                        Financiamento disponível?
+                    </button>
+                </h2>
+                <div id="item1" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+                        Sim, trabalhamos com diversos bancos.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                        data-bs-target="#item2">
+                        Aceita troca?
+                    </button>
+                </h2>
+                <div id="item2" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        Sim, avaliamos seu veículo usado.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Acordeon 2 -->
+    <section class="container py-5">
+        <h2 class="text-center mb-4">Serviços</h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse"
+                        data-bs-target="#serv1">
+                        Revisão Completa
+                    </button>
+                </h2>
+                <div id="serv1" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+                        Revisão preventiva e corretiva.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                        data-bs-target="#serv2">
+                        Garantia Estendida
+                    </button>
+                </h2>
+                <div id="serv2" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        Cobertura adicional para seu veículo.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Depoimentos</h2>
+            <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner text-center">
+                    <div class="carousel-item active">
+                        <h4>"Excelente atendimento!"</h4>
+                        <p>João Silva</p>
+                    </div>
+                    <div class="carousel-item">
+                        <h4>"Comprei meu carro dos sonhos."</h4>
+                        <p>Maria Souza</p>
+                    </div>
+                    <div class="carousel-item">
+                        <h4>"Empresa muito confiável."</h4>
+                        <p>Carlos Oliveira</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contato -->
+    <section id="contato" class="container py-5">
+        <h2 class="text-center mb-4">Contato</h2>
+        <form class="row g-3">
+            <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Nome">
+            </div>
+            <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="E-mail">
+            </div>
+            <div class="col-12">
+                <textarea class="form-control" rows="5" placeholder="Mensagem"></textarea>
+            </div>
+            <div class="col-12">
+                <button class="btn btn-primary">Enviar</button>
+            </div>
+        </form>
+        <div class="mt-5">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15355.2214"
+                width="100%" height="350"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+    <!-- Rodapé -->
+    <footer class="bg-dark text-white text-center p-4">
+        <h5>AutoPrime Motors</h5>
+        <a href="#" class="text-white me-3">
+            <i class="fab fa-facebook fa-2x"></i>
+        </a>
+        <a href="#" class="text-white me-3">
+            <i class="fab fa-instagram fa-2x"></i>
+        </a>
+        <a href="#" class="text-white">
+            <i class="fab fa-whatsapp fa-2x"></i>
+        </a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
